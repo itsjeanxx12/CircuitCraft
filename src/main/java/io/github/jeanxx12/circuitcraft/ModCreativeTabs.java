@@ -12,7 +12,7 @@ import net.minecraft.world.item.Items;
 public class ModCreativeTabs {
     public static final CreativeModeTab CIRCUITCRAFT_TAB = FabricCreativeModeTab.builder().
             title(Component.literal("CircuitCraft"))
-            .icon(() -> new ItemStack(Items.REDSTONE))
+            .icon(() -> new ItemStack(ModBlocks.AND_GATE))
             .displayItems((parameters,output) -> {
                 output.accept(Items.REDSTONE);
             })

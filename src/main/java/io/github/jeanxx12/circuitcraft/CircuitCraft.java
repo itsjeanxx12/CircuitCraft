@@ -23,6 +23,7 @@ public class CircuitCraft implements ModInitializer {
 
 		LOGGER.info("Hello Fabric world!");
 		ModCreativeTabs.initialize();
+		ModBlocks.initialize();
 	}
 
 	public static Identifier id(String path) {
