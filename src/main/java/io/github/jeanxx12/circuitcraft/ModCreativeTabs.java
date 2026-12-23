@@ -14,7 +14,7 @@ public class ModCreativeTabs {
             title(Component.literal("CircuitCraft"))
             .icon(() -> new ItemStack(ModBlocks.AND_GATE))
             .displayItems((parameters,output) -> {
-                output.accept(Items.REDSTONE);
+                output.accept(ModBlocks.AND_GATE);
             })
             .build();
     public static void initialize(){
