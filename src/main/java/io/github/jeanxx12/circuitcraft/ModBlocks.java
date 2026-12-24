@@ -1,5 +1,6 @@
 package io.github.jeanxx12.circuitcraft;
 
+import io.github.jeanxx12.circuitcraft.blocks.AndGateBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
