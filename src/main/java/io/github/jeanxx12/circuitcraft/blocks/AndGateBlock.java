@@ -83,6 +83,6 @@ public class AndGateBlock extends Block {
         int rightSignal = level.getSignal(pos.relative(right), right);
         boolean inputA = leftSignal > 0;
         boolean inputB = rightSignal > 0;
-        return state.setValue(INPUT_B, inputB).setValue(INPUT_A, inputA).setValue(POWERED, inputA && inputB)
+        return state.setValue(INPUT_B, inputB).setValue(INPUT_A, inputA).setValue(POWERED, inputA && inputB);
     }
 }
