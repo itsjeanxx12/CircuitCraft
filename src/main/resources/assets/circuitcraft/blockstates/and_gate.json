@@ -1,7 +1,68 @@
 {
-  "variants": {
-    "": {
-      "model": "circuitcraft:block/and_gate"
+  "multipart": [
+    {
+      "when": {"facing": "north", "input_a": "false", "input_b": "false"},
+      "apply": {"model": "circuitcraft:block/and_gate_0"}
+    },
+    {
+      "when": {"facing": "east", "input_a": "false", "input_b": "false"},
+      "apply": {"model": "circuitcraft:block/and_gate_0", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "input_a": "false", "input_b": "false"},
+      "apply": {"model": "circuitcraft:block/and_gate_0", "y": 180}
+    },
+    {
+      "when": {"facing": "west", "input_a": "false", "input_b": "false"},
+      "apply": {"model": "circuitcraft:block/and_gate_0", "y": 270}
+    },
+    {
+      "when": {"facing": "north", "input_a": "true", "input_b": "false"},
+      "apply": {"model": "circuitcraft:block/and_gate_a"}
+    },
+    {
+      "when": {"facing": "east", "input_a": "true", "input_b": "false"},
+      "apply": {"model": "circuitcraft:block/and_gate_a", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "input_a": "true", "input_b": "false"},
+      "apply": {"model": "circuitcraft:block/and_gate_a", "y": 180}
+    },
+    {
+      "when": {"facing": "west", "input_a": "true", "input_b": "false"},
+      "apply": {"model": "circuitcraft:block/and_gate_a", "y": 270}
+    },
+    {
+      "when": {"facing": "north", "input_a": "false", "input_b": "true"},
+      "apply": {"model": "circuitcraft:block/and_gate_b"}
+    },
+    {
+      "when": {"facing": "east", "input_a": "false", "input_b": "true"},
+      "apply": {"model": "circuitcraft:block/and_gate_b", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "input_a": "false", "input_b": "true"},
+      "apply": {"model": "circuitcraft:block/and_gate_b", "y": 180}
+    },
+    {
+      "when": {"facing": "west", "input_a": "false", "input_b": "true"},
+      "apply": {"model": "circuitcraft:block/and_gate_b", "y": 270}
+    },
+    {
+      "when": {"facing": "north", "input_a": "true", "input_b": "true"},
+      "apply": {"model": "circuitcraft:block/and_gate_1"}
+    },
+    {
+      "when": {"facing": "east", "input_a": "true", "input_b": "true"},
+      "apply": {"model": "circuitcraft:block/and_gate_1", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "input_a": "true", "input_b": "true"},
+      "apply": {"model": "circuitcraft:block/and_gate_1", "y": 180}
+    },
+    {
+      "when": {"facing": "west", "input_a": "true", "input_b": "true"},
+      "apply": {"model": "circuitcraft:block/and_gate_1", "y": 270}
     }
-  }
+  ]
 }
