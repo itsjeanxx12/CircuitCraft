@@ -1,6 +1,5 @@
 {
   "model" : {
     "type": "minecraft:model",
-    "model": "circuitcraft:item/and_gate_1"
-}
-}
+    "model": "circuitcraft:item/andgate_item"
+}}

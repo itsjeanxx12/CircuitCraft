@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "T": "minecraft:redstone_torch",
+    "R": "minecraft:redstone",
+    "C": "minecraft:copper_ingot",
+    "S": "minecraft:stone"
+  },
+  "pattern":[
+    "TRT",
+    "RCR",
+    "SSS"
+  ],
+  "result": {
+    "id": "circuitcraft:and_gate",
+    "count": 1
+  }
+}

@@ -22,7 +22,7 @@
 			"io.github.jeanxx12.circuitcraft.client.CircuitCraftClient"
 		],
 		"fabric-datagen": [
-			"io.github.jeanxx12.circuitcraft.client.CircuitCraftDataGenerator"
+			"io.github.jeanxx12.circuitcraft.datagen.CircuitCraftDataGenerator"
 		]
 	},
 	"mixins": [
