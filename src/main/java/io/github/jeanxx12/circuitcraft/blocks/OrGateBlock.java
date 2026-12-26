@@ -17,6 +17,10 @@ import org.jspecify.annotations.Nullable;
 public class OrGateBlock extends Block {
     public OrGateBlock(Properties properties) {
         super(properties);
+        registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH)
+                .setValue(POWERED, false)
+                .setValue(INPUT_A, false)
+                .setValue(INPUT_B, false));
     }
     public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final BooleanProperty POWERED = BlockStateProperties.POWERED;
@@ -27,10 +31,6 @@ public class OrGateBlock extends Block {
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);
         builder.add(FACING, POWERED, INPUT_A, INPUT_B);
-        registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH)
-                .setValue(POWERED, false)
-                .setValue(INPUT_A, false)
-                .setValue(INPUT_B, false));
     }
 
     private BlockState calculateState(Level level, BlockPos pos, BlockState state){
