@@ -1,3 +1,4 @@
 {
-  "item.circuitcraft.and_gate": "AND Gate"
+  "item.circuitcraft.and_gate": "AND Gate",
+  "item.circuitcraft.or_gate": "OR Gate"
 }

@@ -15,6 +15,7 @@ public class ModCreativeTabs {
             .icon(() -> new ItemStack(ModItems.TAB_ICON))
             .displayItems((parameters,output) -> {
                 output.accept(ModBlocks.AND_GATE);
+                output.accept(ModBlocks.OR_GATE);
             })
             .build();
     public static void initialize(){

@@ -13,6 +13,8 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.redstone.Orientation;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jspecify.annotations.Nullable;
 
 public class AndGateBlock extends Block {
@@ -84,5 +86,12 @@ public class AndGateBlock extends Block {
         boolean inputA = leftSignal > 0;
         boolean inputB = rightSignal > 0;
         return state.setValue(INPUT_B, inputB).setValue(INPUT_A, inputA).setValue(POWERED, inputA && inputB);
+    }
+
+    private static final VoxelShape SHAPE = Block.box(0,0,0,16,2,16);
+
+    @Override
+    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+        return SHAPE;
     }
 }
