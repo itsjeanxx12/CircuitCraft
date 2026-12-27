@@ -1,0 +1,36 @@
+{
+  "multipart": [
+    {
+      "when": {"facing": "north", "input": "false"},
+      "apply": {"model":  "circuitcraft:block/not_gate_1"}
+    },
+    {
+      "when": {"facing": "east", "input": "false"},
+      "apply": {"model": "circuitcraft:block/not_gate_1", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "input": "false"},
+      "apply": {"model": "circuitcraft:block/not_gate_1", "y":  180}
+    },
+    {
+      "when": {"facing": "west", "input": "false"},
+      "apply": {"model": "circuitcraft:block/not_gate_1", "y": 270}
+    },
+    {
+      "when": {"facing": "north", "input": "true"},
+      "apply": {"model":  "circuitcraft:block/not_gate_0"}
+    },
+    {
+      "when": {"facing": "east", "input": "true"},
+      "apply": {"model": "circuitcraft:block/not_gate_0", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "input": "true"},
+      "apply": {"model": "circuitcraft:block/not_gate_0", "y":  180}
+    },
+    {
+      "when": {"facing": "west", "input": "true"},
+      "apply": {"model": "circuitcraft:block/not_gate_0", "y": 270}
+    }
+  ]
+}

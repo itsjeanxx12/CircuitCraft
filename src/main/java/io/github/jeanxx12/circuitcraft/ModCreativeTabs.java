@@ -16,6 +16,7 @@ public class ModCreativeTabs {
             .displayItems((parameters,output) -> {
                 output.accept(ModBlocks.AND_GATE);
                 output.accept(ModBlocks.OR_GATE);
+                output.accept(ModBlocks.NOT_GATE);
             })
             .build();
     public static void initialize(){

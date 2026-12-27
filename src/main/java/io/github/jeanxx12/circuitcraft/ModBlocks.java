@@ -1,6 +1,7 @@
 package io.github.jeanxx12.circuitcraft;
 
 import io.github.jeanxx12.circuitcraft.blocks.AndGateBlock;
+import io.github.jeanxx12.circuitcraft.blocks.NotGateBlock;
 import io.github.jeanxx12.circuitcraft.blocks.OrGateBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -26,6 +27,10 @@ public class ModBlocks {
                     .requiresCorrectToolForDrops()));
     public static final Block OR_GATE = registerBlock("or_gate",
             properties -> new OrGateBlock(properties.sound(SoundType.STONE)
+                    .strength(1.5f)
+                    .requiresCorrectToolForDrops()));
+    public static final Block NOT_GATE = registerBlock("not_gate",
+            properties -> new NotGateBlock(properties.sound(SoundType.STONE)
                     .strength(1.5f)
                     .requiresCorrectToolForDrops()));
 
