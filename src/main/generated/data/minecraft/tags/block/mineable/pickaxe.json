@@ -1,5 +1,7 @@
 {
   "values": [
-    "circuitcraft:and_gate"
+    "circuitcraft:and_gate",
+    "circuitcraft:not_gate",
+    "circuitcraft:or_gate"
   ]
 }

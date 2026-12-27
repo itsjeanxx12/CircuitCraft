@@ -18,6 +18,8 @@ public class CCBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider registries) {
-        this.builder(BlockTags.MINEABLE_WITH_PICKAXE).add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID, "and_gate")));
+        this.builder(BlockTags.MINEABLE_WITH_PICKAXE).add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID, "and_gate")))
+                .add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID,"not_gate")))
+                .add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID, "or_gate")));
     }
 }
