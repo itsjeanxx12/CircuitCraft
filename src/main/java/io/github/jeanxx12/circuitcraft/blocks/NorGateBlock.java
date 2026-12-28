@@ -86,4 +86,3 @@ public class NorGateBlock extends Block {
         return SHAPE;
     }
 }
-

@@ -38,6 +38,10 @@ public class ModBlocks {
             properties -> new NandGateBlock(properties.sound(SoundType.STONE)
                     .strength(1.5f)
                     .requiresCorrectToolForDrops()));
+    public static final Block NOR_GATE = registerBlock("nor_gate",
+            properties -> new NandGateBlock(properties.sound(SoundType.STONE)
+                    .strength(1.5f)
+                    .requiresCorrectToolForDrops()));
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory) {
         ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, name));
