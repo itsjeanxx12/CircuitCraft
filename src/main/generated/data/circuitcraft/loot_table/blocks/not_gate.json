@@ -7,11 +7,10 @@
           "condition": "minecraft:survives_explosion"
         }
       ],
-      "entries":
-      [
+      "entries": [
         {
           "type": "minecraft:item",
-          "name": "circuitcraft:or_gate"
+          "name": "circuitcraft:not_gate"
         }
       ],
       "rolls": 1.0

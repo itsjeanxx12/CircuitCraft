@@ -7,5 +7,6 @@ public class CircuitCraftDataGenerator implements DataGeneratorEntrypoint {
     @Override
     public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
         fabricDataGenerator.createPack().addProvider(CCBlockTagProvider::new);
+        fabricDataGenerator.createPack().addProvider(CCLootTableProvider::new);
     }
 }
