@@ -1,4 +1,5 @@
 # CircuitCraft
+![](https://cdn.hackclub.com/01a2c2e4-dcd6-7179-a667-68a9566e4ec8/circuitcraft.png)
 CircuitCraft is a minecraft mod that brings digital electronics to redstone through logic gates, flip-flops, counters, registers, and other electronic components, allowing players to build digital circuits like using an FPGA.
 # Installation Requirements
 - Minecraft 26.2 (Fabric Loader)
