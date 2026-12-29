@@ -67,7 +67,7 @@ public class NotGateBlock extends Block {
         Direction facing = state.getValue(FACING);
         Direction opposite = facing.getOpposite();
         boolean powered = state.getValue(POWERED);
-        if (powered) {
+        if (powered && direction == opposite) {
             return 15;
         }
         return 0;
