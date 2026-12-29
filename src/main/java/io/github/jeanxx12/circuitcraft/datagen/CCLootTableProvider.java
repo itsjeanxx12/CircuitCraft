@@ -21,5 +21,6 @@ public class CCLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.NOT_GATE);
         dropSelf(ModBlocks.NAND_GATE);
         dropSelf(ModBlocks.NOR_GATE);
+        dropSelf(ModBlocks.XOR_GATE);
     }
 }

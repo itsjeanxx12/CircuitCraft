@@ -4,6 +4,7 @@
     "circuitcraft:not_gate",
     "circuitcraft:or_gate",
     "circuitcraft:nand_gate",
-    "circuitcraft:nor_gate"
+    "circuitcraft:nor_gate",
+    "circuitcraft:xor_gate"
   ]
 }
