@@ -25,6 +25,7 @@ CircuitCraft is a minecraft mod that brings digital electronics to redstone thro
 |   0   |   1   |   0   |   1   |   0   |   1   |   1   |   0   |
 |   1   |   0   |   0   |   1   |   0   |   1   |   1   |   0   |
 |   1   |   1   |   1   |   1   |   0   |   0   |   0   |   1   |
+
 **NOT Gate: inverter, 0 goes in, 1 comes out, vice versa**
 # Release
 Current release is v0.1.0 : Logic Gates Update
