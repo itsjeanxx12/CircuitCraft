@@ -3,15 +3,14 @@
 	"id": "circuitcraft",
 	"version": "${version}",
 	"name": "CircuitCraft",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "CircuitCraft is a minecraft mod that brings digital electronics to redstone through logic gates, flip-flops, counters, registers, and other electronic components, allowing players to build digital circuits like using an FPGA.",
 	"authors": [
-		"Me!"
+		"Jean Moussi"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/itsjeanxx12/CircuitCraft"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/circuitcraft/icon.png",
 	"environment": "*",
 	"entrypoints": {
