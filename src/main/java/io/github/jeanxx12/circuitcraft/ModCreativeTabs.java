@@ -20,6 +20,7 @@ public class ModCreativeTabs {
                 output.accept(ModBlocks.NAND_GATE);
                 output.accept(ModBlocks.NOR_GATE);
                 output.accept(ModBlocks.XOR_GATE);
+                output.accept(ModBlocks.XNOR_GATE);
             })
             .build();
     public static void initialize(){

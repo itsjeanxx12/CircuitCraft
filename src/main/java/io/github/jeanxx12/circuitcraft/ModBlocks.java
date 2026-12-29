@@ -43,6 +43,10 @@ public class ModBlocks {
             properties -> new XorGateBlock(properties.sound(SoundType.STONE)
                     .strength(1.5f)
                     .requiresCorrectToolForDrops()));
+    public static final Block XNOR_GATE = registerBlock("xnor_gate",
+            properties -> new XnorGateBlock(properties.sound(SoundType.STONE)
+                    .strength(1.5f)
+                    .requiresCorrectToolForDrops()));
 
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory) {

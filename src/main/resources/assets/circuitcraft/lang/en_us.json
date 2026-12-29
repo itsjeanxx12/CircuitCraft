@@ -4,5 +4,6 @@
   "item.circuitcraft.not_gate": "NOT Gate",
   "item.circuitcraft.nor_gate": "NOR Gate",
   "item.circuitcraft.nand_gate": "NAND Gate",
-  "item.circuitcraft.xor_gate": "XOR Gate"
+  "item.circuitcraft.xor_gate": "XOR Gate",
+  "item.circuitcraft.xnor_gate": "XNOR Gate"
 }

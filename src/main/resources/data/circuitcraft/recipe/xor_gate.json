@@ -14,7 +14,7 @@
     "SSS"
   ],
   "result":{
-    "result": "circuitcraft:xor_gate",
+    "id": "circuitcraft:xor_gate",
     "count": 1
   }
 }
