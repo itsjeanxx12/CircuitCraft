@@ -23,6 +23,7 @@ public class CCBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID, "or_gate")))
         .add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID,"nand_gate")))
         .add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID, "nor_gate")))
-        .add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID, "xor_gate")));
+        .add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID, "xor_gate")))
+                .add(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID, "xnor_gate")));
     }
 }
