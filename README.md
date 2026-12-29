@@ -30,3 +30,6 @@ CircuitCraft is a minecraft mod that brings digital electronics to redstone thro
 **NOT Gate: inverter, 0 goes in, 1 comes out, vice versa**
 # Release
 Current release is v0.1.0 : Logic Gates Update
+CircuitCraft is still pending review on Modrinth and Curseforge
+# AI Disclosure
+AI was not used in this project for code, it was used for questions about Fabric's documentation and methods.
