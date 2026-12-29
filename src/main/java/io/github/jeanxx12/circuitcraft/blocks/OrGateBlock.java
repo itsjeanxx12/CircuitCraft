@@ -19,7 +19,9 @@ import org.jspecify.annotations.Nullable;
 public class OrGateBlock extends Block {
     public OrGateBlock(Properties properties) {
         super(properties);
-        registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH)
+        BlockState startingState = this.getStateDefinition().any();
+        registerDefaultState(startingState
+                .setValue(FACING, Direction.NORTH)
                 .setValue(POWERED, false)
                 .setValue(INPUT_A, false)
                 .setValue(INPUT_B, false));

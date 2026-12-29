@@ -1,9 +1,6 @@
 package io.github.jeanxx12.circuitcraft;
 
-import io.github.jeanxx12.circuitcraft.blocks.AndGateBlock;
-import io.github.jeanxx12.circuitcraft.blocks.NandGateBlock;
-import io.github.jeanxx12.circuitcraft.blocks.NotGateBlock;
-import io.github.jeanxx12.circuitcraft.blocks.OrGateBlock;
+import io.github.jeanxx12.circuitcraft.blocks.*;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -39,9 +36,14 @@ public class ModBlocks {
                     .strength(1.5f)
                     .requiresCorrectToolForDrops()));
     public static final Block NOR_GATE = registerBlock("nor_gate",
-            properties -> new NandGateBlock(properties.sound(SoundType.STONE)
+            properties -> new NorGateBlock(properties.sound(SoundType.STONE)
                     .strength(1.5f)
                     .requiresCorrectToolForDrops()));
+    public static final Block XOR_GATE = registerBlock("xor_gate",
+            properties -> new XorGateBlock(properties.sound(SoundType.STONE)
+                    .strength(1.5f)
+                    .requiresCorrectToolForDrops()));
+
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory) {
         ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, name));

@@ -1,5 +1,7 @@
 {
   "item.circuitcraft.and_gate": "AND Gate",
   "item.circuitcraft.or_gate": "OR Gate",
-  "item.circuitcraft.not_gate": "NOT Gate"
+  "item.circuitcraft.not_gate": "NOT Gate",
+  "item.circuitcraft.nor_gate": "NOR Gate",
+  "item.circuitcraft.nand_gate": "NAND Gate"
 }

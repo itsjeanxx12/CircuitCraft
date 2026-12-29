@@ -17,5 +17,4 @@ public class ModItems {
             new Item(new Item.Properties()
                     .setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(CircuitCraft.MOD_ID, "tab_icon"))))
     );
-
 }
