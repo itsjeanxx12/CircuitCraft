@@ -1,6 +1,9 @@
 # CircuitCraft
 CircuitCraft is a minecraft mod that brings digital electronics to redstone through logic gates, flip-flops, counters, registers, and other electronic components, allowing players to build digital circuits like using an FPGA.
-# Logic Gates
+# Installation Requirements
+- Minecraft 26.2 (Fabric Loader)
+- Fabric API
+# Logic Gates with Recipes
 ## AND Gate
 ![](https://user-cdn.hackclub-assets.com/01a2b20f-3d2c-7b5b-ae3d-532837189a3b/andgate_showcase.png)
 ## OR Gate
@@ -15,3 +18,13 @@ CircuitCraft is a minecraft mod that brings digital electronics to redstone thro
 ![](https://cdn.hackclub.com/01a2c2b4-d85b-768b-8c92-11b1d7d18c8e/xorgate_showcase.png)
 ## XNOR Gate
 ![](https://cdn.hackclub.com/01a2c2b4-d610-7e84-a4e3-b68682286005/xnorgate_showcase.png)
+## Truth Table
+|   A   |   B   |  AND  |  OR   |  NOR  | NAND  |  XOR  | XNOR  |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|   0   |   0   |   0   |   0   |   1   |   1   |   0   |   1   |
+|   0   |   1   |   0   |   1   |   0   |   1   |   1   |   0   |
+|   1   |   0   |   0   |   1   |   0   |   1   |   1   |   0   |
+|   1   |   1   |   1   |   1   |   0   |   0   |   0   |   1   |
+**NOT Gate: inverter, 0 goes in, 1 comes out, vice versa**
+# Release
+Current release is v0.1.0 : Logic Gates Update
