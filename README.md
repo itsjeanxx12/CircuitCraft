@@ -31,6 +31,6 @@ CircuitCraft is a minecraft mod that brings digital electronics to redstone thro
 # Release
 Current release is v0.1.0 : Logic Gates Update
 CircuitCraft is still pending review on Modrinth.
-Update (30 Dec): Approved on curseforge: [](https://www.curseforge.com/minecraft/mc-mods/circuitcraft-digital-electronics)
+Update (30 Dec): Approved on curseforge: [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/circuitcraft-digital-electronics)
 # AI Disclosure
 AI was not used in this project for code, it was used for questions about Fabric's documentation and methods.
